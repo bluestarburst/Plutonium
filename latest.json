@@ -43,5 +43,8 @@
       "signature": "",
       "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_aarch64.dmg"
     }
+  },
+  "channels": {
+    "nightly": "https://github.com/bluestarburst/Plutonium/releases/download/update-feed/nightly.json"
   }
 }
