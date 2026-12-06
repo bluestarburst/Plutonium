@@ -1,47 +1,47 @@
 {
-  "version": "1.6.1",
-  "notes": "Automated release from main.",
-  "pub_date": "2026-10-01T06:46:13.340Z",
+  "version": "1.6.2",
+  "notes": "",
+  "pub_date": "2026-12-06T23:31:34.739Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2lqR2RuVXYwS2JCcmlxL1RZVzNDcWtmeUlYbHRhNlNEVTUzS2E5MXpHOEZaejduZ296QjVGVEZqSkxDSFZnZWtXOGduV3J3YUtuNE9TaEl2QUV4bkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM0OTYzCWZpbGU6UGx1dG9uaXVtLmFwcC50YXIuZ3oKYWRwZlBYVFh5UnhxY2liRGtndzJjWVh4eDh6eW5LUFNia0FmdjVSRVdYL2luOWNuajhqdnF5ZFY3VzJVYldMd3IyeldaVEdCeU9TRExqYUJHT2xzQWc9PQo=",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd3ZZQ2dwN3hQWW9tVWxWLzU3TU9ERGtobFNoOFB6YTVXWlUrT2JZVkppVkVHWXZZT0NHTGMzSzNGb0cwTDYxR1hxYWpCTG1XY3FPaDFFV2ZpWWVuYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk4ODYxCWZpbGU6UGx1dG9uaXVtLmFwcC50YXIuZ3oKVmNERldZM3ErZ3NaUjArTkNiSW1LalE2THBYM3lBd2tmMExnTnRtbkxyVmMwZjB6MGMzdXQrVTVNQjEvMXZUTkxnaHhySFhoYlRHYkhlMGpDbXZqRGc9PQo=",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2lqR2RuVXYwS2JCcmlxL1RZVzNDcWtmeUlYbHRhNlNEVTUzS2E5MXpHOEZaejduZ296QjVGVEZqSkxDSFZnZWtXOGduV3J3YUtuNE9TaEl2QUV4bkFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM0OTYzCWZpbGU6UGx1dG9uaXVtLmFwcC50YXIuZ3oKYWRwZlBYVFh5UnhxY2liRGtndzJjWVh4eDh6eW5LUFNia0FmdjVSRVdYL2luOWNuajhqdnF5ZFY3VzJVYldMd3IyeldaVEdCeU9TRExqYUJHT2xzQWc9PQo=",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd3ZZQ2dwN3hQWW9tVWxWLzU3TU9ERGtobFNoOFB6YTVXWlUrT2JZVkppVkVHWXZZT0NHTGMzSzNGb0cwTDYxR1hxYWpCTG1XY3FPaDFFV2ZpWWVuYmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk4ODYxCWZpbGU6UGx1dG9uaXVtLmFwcC50YXIuZ3oKVmNERldZM3ErZ3NaUjArTkNiSW1LalE2THBYM3lBd2tmMExnTnRtbkxyVmMwZjB6MGMzdXQrVTVNQjEvMXZUTkxnaHhySFhoYlRHYkhlMGpDbXZqRGc9PQo=",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2pBTVJCMFRoaG5uUXhoOXU0bGNuWEZ6cUpMWXM2YkloU0ttZEJtakx1VndFZmpVNHJXYlFqOHFvVlp0Zk1qY3kvU09lZVhKYmhIM3hSYmh4djVWcVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM2MDYzCWZpbGU6UGx1dG9uaXVtXzEuNi4xX2FtZDY0LkFwcEltYWdlCnVDb3BzN25OR1dETEwwMGZ4SGpUaktVc09za2JNMG4zQzJsZng4QzdqeGUyT0lOQkJvZGViZldIaWw5RkduUzF4T3E5MDdmTE8yYWtLVjJXcTU3OEN3PT0K",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd3BIRWdTWElHZ0h6dGNweStUQXUwRWFoQ2ZEWjg2dXlSblFuSnlMUEJsZUVpS0VTaDdnRGN5aE1WR1lNN3RLZnpMc05WTEYrcVdLdU1ldCsrdEwwb0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5Mjk2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX2FtZDY0LkFwcEltYWdlCkFZYWFrMldQWHBYY0owaFYxV1pqbURzWXNUa2xKdllVcXNYK1dIVUFCQnh4RFlMY1JGcWoyOXdqRnpvU3dhcDMreStRZWdORFpkZUdaREYxZm1rR0JnPT0K",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2pBTVJCMFRoaG5uUXhoOXU0bGNuWEZ6cUpMWXM2YkloU0ttZEJtakx1VndFZmpVNHJXYlFqOHFvVlp0Zk1qY3kvU09lZVhKYmhIM3hSYmh4djVWcVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM2MDYzCWZpbGU6UGx1dG9uaXVtXzEuNi4xX2FtZDY0LkFwcEltYWdlCnVDb3BzN25OR1dETEwwMGZ4SGpUaktVc09za2JNMG4zQzJsZng4QzdqeGUyT0lOQkJvZGViZldIaWw5RkduUzF4T3E5MDdmTE8yYWtLVjJXcTU3OEN3PT0K",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd3BIRWdTWElHZ0h6dGNweStUQXUwRWFoQ2ZEWjg2dXlSblFuSnlMUEJsZUVpS0VTaDdnRGN5aE1WR1lNN3RLZnpMc05WTEYrcVdLdU1ldCsrdEwwb0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5Mjk2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX2FtZDY0LkFwcEltYWdlCkFZYWFrMldQWHBYY0owaFYxV1pqbURzWXNUa2xKdllVcXNYK1dIVUFCQnh4RFlMY1JGcWoyOXdqRnpvU3dhcDMreStRZWdORFpkZUdaREYxZm1rR0JnPT0K",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd3U4THR1VVpDSEVTcEE3OGh1SEFxRHllS2RwdGdvbFpLRzFZYU5QU0lKSTV2cWl2ajY5MkNoQXVCWlAzSS8xV1JKQnd4dWo4YmFjd3JEbGJDUmJJcXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM2MDYzCWZpbGU6UGx1dG9uaXVtXzEuNi4xX2FtZDY0LmRlYgo0bENQKzk2Z2NISnNlSVNCNnZ6RzdWMk5kQlNTRTFtdlVYamhBejdmWFEyYUxxQW1IeUt0NVNWSUZ2UGQ4VmQzSGlRNFNvZjBwdHNLamkxUk5HeXNDdz09Cg==",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2lUUEZpQWV3SGoxOE44ME1zRG8rbVJvZ1BZMjJzdkIzZzhRKzRDanlMZHNPM3lNdnZ4akVDOHZMbGQvWjI2U0Q0Tm83QzNGVWlrb0IzajAwSFNBSWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5Mjk2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX2FtZDY0LmRlYgp1QXZabG41OEtFSnFVMUFLTnhjMktiSG15YS9LcFM5RTljbFFoVGdtdW92K05CdWxQZTZ2Z0Fqb1o0M3FzK1hNTmZTWTNrME82Ynowc0EvSDFTZUFBZz09Cg==",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2cxa1haWVJ0WnBuNXIwVWZNQ2Vnak0vZ0FsM0MrVVFhM3VjbUg0REsrODFXUWVQdFBURkEyZU5vWFFMQWdtV1FJUUNHNUxub2NCRjNyZzVQbWpTZndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM2MDYzCWZpbGU6UGx1dG9uaXVtLTEuNi4xLTEueDg2XzY0LnJwbQphQitpOEY3dm5yYjYzRGs0Qmh5YmZRTkx4bHVmSzhOaUo1M3BQd3dOcW55bGg5YUV6djdCWlJXSXo1UmxGVjVzQzFQZ3JFMms0anhFNzVDWGk2aHFDQT09Cg==",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium-1.6.1-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2lDRkx1TGxhMFdtNnVqVXVlSzJ1aGk3U25FVHduendNWEUyMW5PcExMZEtLdyt5NEhNbHAzK3NYL0VNYkI1YUR3TXYvU2YxV01TWW14alh1b2NSZUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5Mjk2CWZpbGU6UGx1dG9uaXVtLTEuNi4yLTEueDg2XzY0LnJwbQo1T3lNRFN1RXI5WEszYmxveWV1K2ozTzZZNGdsNncwNUMrMWNUb3Z1dks3T3BpL0pCY0ZRUlgySEc1N0l3SlNwSDhPeGtGQUJReE15TFBjaGRqV2JDUT09Cg==",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium-1.6.2-1.x86_64.rpm"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2dvSWluWlZlb0RIY2ZIbkxkS1VCeHlxb2llVlEvRWNGN283d3djczNOSk1XdmZuYS9iUjRjY0EyNkV4L1ZKYjdaSXV2RVcydXlmMnNiQzk5T3VxdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM3MTY1CWZpbGU6UGx1dG9uaXVtXzEuNi4xX3g2NF9lbi1VUy5tc2kKd1VVQmtNNkNXTCs2MVlhbG1PNzZSU0ZUNnpKSy81RUVKUnVNUldmTDhkUmFRU0U4Snh1UHpsMDk3bzRXQ09waUFuQ2xvZjcwR2U4T0ZqS1EvcmFDQnc9PQo=",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2pnWG9PQnY1bGxjMG5ha3kyZjR3UTJHYWM0OVVxaHhuYnVFdmdsbmtjY3h3c3VWYXBDellvVUlDaWFwWXE0T3hSeEMwN1ZFWWlpWE9xZDRyNngyM1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5ODg2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX3g2NF9lbi1VUy5tc2kKa3pZVXVyU1dRcWxncVg2YW1JUlBXTWdicm5PUTZIbjVwQ0hYQXA3Y1luNGxYSU95STdDUkVGMGVwNUYyRWM5ZE9mRGlTOVpwUjl6YnVJaE4vTTBPQWc9PQo=",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_x64_en-US.msi"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2dvSWluWlZlb0RIY2ZIbkxkS1VCeHlxb2llVlEvRWNGN283d3djczNOSk1XdmZuYS9iUjRjY0EyNkV4L1ZKYjdaSXV2RVcydXlmMnNiQzk5T3VxdUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM3MTY1CWZpbGU6UGx1dG9uaXVtXzEuNi4xX3g2NF9lbi1VUy5tc2kKd1VVQmtNNkNXTCs2MVlhbG1PNzZSU0ZUNnpKSy81RUVKUnVNUldmTDhkUmFRU0U4Snh1UHpsMDk3bzRXQ09waUFuQ2xvZjcwR2U4T0ZqS1EvcmFDQnc9PQo=",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2pnWG9PQnY1bGxjMG5ha3kyZjR3UTJHYWM0OVVxaHhuYnVFdmdsbmtjY3h3c3VWYXBDellvVUlDaWFwWXE0T3hSeEMwN1ZFWWlpWE9xZDRyNngyM1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5ODg2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX3g2NF9lbi1VUy5tc2kKa3pZVXVyU1dRcWxncVg2YW1JUlBXTWdicm5PUTZIbjVwQ0hYQXA3Y1luNGxYSU95STdDUkVGMGVwNUYyRWM5ZE9mRGlTOVpwUjl6YnVJaE4vTTBPQWc9PQo=",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_x64_en-US.msi"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2pmTGx5Y1FTUGpmbThpeVlpaGZLL3l4RDltM1FRa3N0eHJuRUJXbUs2cEk3bkpjZlMrMnZJUkowWXBQa3hBNmxFdFdkTXpFUFdPNkkvbmFMZythakFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwODM3MTY1CWZpbGU6UGx1dG9uaXVtXzEuNi4xX3g2NC1zZXR1cC5leGUKbjdHNFJwTDQxbm5VdWI3cEJUV25tbW00S3A0eENVbmRVZ1poaGdMOVp3MFkyWGFPMkNIQlRaQjYxYmxEQ3R0eEtXc3ZIcTcxcFNFTGk4cFczWXdJQmc9PQo=",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdU94WnM3enpKd2w3amNpSmVjTE5uQnFtUHFkUEhXaWoyYjVlSURFeHk5YVRlMzNyUGNHRTJFdnc0RWpxSnk1OXpta28rRDdMQThYUnlLMFlxUnZxaVZ0MkJ4TkZhaVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5ODg2CWZpbGU6UGx1dG9uaXVtXzEuNi4yX3g2NC1zZXR1cC5leGUKZlZVWXZDWlNvenRlUmI3b1lnMTQ2UVZHZEZweGplaXNFMk5MeHBoNFBUUG5yVWtrd1pFd1hsbUdvUjB1V09vY2hFL0U4OFJERW02TkVyMTl6Q2VEQUE9PQo=",
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_x64-setup.exe"
     },
     "darwin-aarch64-dmg": {
       "signature": "",
-      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.1/Plutonium_1.6.1_aarch64.dmg"
+      "url": "https://github.com/bluestarburst/Plutonium/releases/download/v1.6.2/Plutonium_1.6.2_aarch64.dmg"
     }
   },
   "channels": {
